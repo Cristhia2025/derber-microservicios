@@ -1,0 +1,22 @@
+
+# Archivos generados por Maven
+target/
+**/target/
+
+# Archivos generados por IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuraciones privadas
+.env
+.env.*
+!.env.example
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
